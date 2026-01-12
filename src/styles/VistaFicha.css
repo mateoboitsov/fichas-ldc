@@ -1,0 +1,246 @@
+.vista-ficha {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.modo-compartido-banner {
+  background: #dbeafe;
+  border: 1px solid #93c5fd;
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  text-align: center;
+  color: #1e40af;
+  font-size: 0.875rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.vista-ficha-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.vista-ficha-acciones {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn-volver {
+  padding: 0.5rem 1rem;
+  background: transparent;
+  color: #6b7280;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-volver:hover {
+  background: #f9fafb;
+  border-color: #9ca3af;
+  color: #374151;
+}
+
+.btn-compartir,
+.btn-pdf {
+  padding: 0.5rem 1.5rem;
+  background: #111827;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-compartir:hover,
+.btn-pdf:hover {
+  background: #374151;
+}
+
+.vista-ficha-error {
+  text-align: center;
+  padding: 4rem 2rem;
+  color: #6b7280;
+}
+
+.ficha-construccion-vista {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.ficha-vista-header {
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.ficha-vista-titulo {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #111827;
+  margin: 0;
+}
+
+.ficha-vista-seccion {
+  margin-bottom: 2rem;
+}
+
+.ficha-vista-secciones-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.ficha-vista-seccion-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ficha-vista-seccion-titulo {
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #374151;
+  margin: 0;
+  margin-bottom: 1rem;
+}
+
+.btn-ver-voluntarios {
+  padding: 0.5rem 1rem;
+  background: #f3f4f6;
+  color: #111827;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  transition: all 0.2s;
+}
+
+.btn-ver-voluntarios:hover {
+  background: #e5e7eb;
+  border-color: #9ca3af;
+}
+
+.ficha-vista-texto {
+  font-size: 0.9375rem;
+  color: #111827;
+  margin: 0;
+}
+
+.ficha-vista-lista,
+.ficha-vista-lista-pasos {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.ficha-vista-lista-pasos {
+  counter-reset: paso-counter;
+}
+
+.ficha-vista-lista-pasos > li {
+  counter-increment: paso-counter;
+}
+
+.ficha-vista-lista-pasos > li::before {
+  content: counter(paso-counter) '. ';
+  font-weight: 600;
+  margin-right: 0.5rem;
+  color: #111827;
+}
+
+.ficha-vista-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem;
+  font-size: 0.9375rem;
+  color: #111827;
+}
+
+.ficha-vista-item.interactivo {
+  cursor: pointer;
+  border-radius: 6px;
+  transition: background-color 0.2s;
+}
+
+.ficha-vista-item.interactivo:hover {
+  background: #f9fafb;
+}
+
+.ficha-vista-item.completado {
+  text-decoration: line-through;
+  color: #6b7280;
+}
+
+.ficha-vista-checkbox {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #6b7280;
+}
+
+.ficha-vista-item.completado .ficha-vista-checkbox {
+  color: #10b981;
+}
+
+@media (max-width: 1024px) {
+  .ficha-vista-secciones-row {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .vista-ficha {
+    padding: 1rem;
+  }
+
+  .vista-ficha-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .vista-ficha-acciones {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .btn-compartir,
+  .btn-pdf {
+    width: 100%;
+  }
+
+  .ficha-construccion-vista {
+    padding: 1.5rem;
+  }
+
+  .ficha-vista-titulo {
+    font-size: 1.5rem;
+  }
+}

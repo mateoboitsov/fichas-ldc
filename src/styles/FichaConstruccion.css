@@ -1,0 +1,288 @@
+.ficha-construccion {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.ficha-header {
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.ficha-header-acciones {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.btn-cancelar {
+  padding: 0.5rem 1rem;
+  background: transparent;
+  color: #6b7280;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-cancelar:hover {
+  background: #f9fafb;
+  border-color: #9ca3af;
+  color: #374151;
+}
+
+.btn-guardar {
+  padding: 0.5rem 1.5rem;
+  background: #111827;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-guardar:hover {
+  background: #374151;
+}
+
+.ficha-titulo {
+  width: 100%;
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #111827;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 0.5rem 0;
+}
+
+.ficha-titulo::placeholder {
+  color: #9ca3af;
+}
+
+.ficha-secciones-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.ficha-seccion {
+  margin-bottom: 2.5rem;
+}
+
+.ficha-secciones-row > .ficha-seccion {
+  margin-bottom: 0;
+}
+
+.seccion-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.seccion-titulo {
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #374151;
+  margin: 0;
+  margin-bottom: 1rem;
+}
+
+.btn-agregar {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #6b7280;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.btn-agregar:hover {
+  background: #f9fafb;
+  border-color: #9ca3af;
+  color: #374151;
+}
+
+.ficha-input-simple {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 0.9375rem;
+  font-family: inherit;
+  color: #111827;
+  background: #ffffff;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.ficha-input-simple:focus {
+  border-color: #6b7280;
+}
+
+.ficha-input-simple::placeholder {
+  color: #9ca3af;
+}
+
+.ficha-input-tiempo {
+  width: 100%;
+  max-width: 200px;
+  padding: 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 0.9375rem;
+  font-family: inherit;
+  color: #111827;
+  background: #ffffff;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.ficha-input-tiempo:focus {
+  border-color: #6b7280;
+}
+
+.ficha-dos-columnas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.checklist {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.checklist-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem;
+  border-radius: 6px;
+  transition: background-color 0.2s;
+}
+
+.checklist-item:hover {
+  background: #f9fafb;
+}
+
+.checkbox {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  accent-color: #374151;
+  flex-shrink: 0;
+}
+
+.checklist-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 0.9375rem;
+  color: #111827;
+  padding: 0.25rem 0;
+}
+
+.checklist-input::placeholder {
+  color: #9ca3af;
+}
+
+.checklist-item:has(.checkbox:checked) .checklist-input {
+  text-decoration: line-through;
+  color: #6b7280;
+}
+
+.btn-eliminar {
+  width: 24px;
+  height: 24px;
+  border: none;
+  background: transparent;
+  color: #9ca3af;
+  font-size: 1.25rem;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  transition: all 0.2s;
+  flex-shrink: 0;
+}
+
+.btn-eliminar:hover {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.btn-agregar-lista {
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: 0.5rem;
+  border: 1px dashed #d1d5db;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #6b7280;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.btn-agregar-lista:hover {
+  background: #f9fafb;
+  border-color: #9ca3af;
+  border-style: solid;
+  color: #374151;
+}
+
+@media (max-width: 1024px) {
+  .ficha-secciones-row {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .ficha-secciones-row > .ficha-seccion {
+    margin-bottom: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .ficha-construccion {
+    padding: 1.5rem;
+  }
+  
+  .ficha-titulo {
+    font-size: 1.5rem;
+  }
+  
+  .seccion-titulo {
+    font-size: 1.125rem;
+  }
+
+  .ficha-dos-columnas {
+    grid-template-columns: 1fr;
+  }
+}

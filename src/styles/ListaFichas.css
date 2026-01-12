@@ -1,0 +1,276 @@
+.lista-fichas {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.lista-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.lista-header-botones {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.btn-ejemplo-header {
+  padding: 0.75rem 1.5rem;
+  background: #f3f4f6;
+  color: #111827;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-ejemplo-header:hover {
+  background: #e5e7eb;
+  border-color: #9ca3af;
+}
+
+.lista-titulo {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #111827;
+  margin: 0;
+}
+
+.btn-nueva-ficha {
+  padding: 0.75rem 1.5rem;
+  background: #111827;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-nueva-ficha:hover {
+  background: #374151;
+}
+
+.lista-vacia {
+  text-align: center;
+  padding: 4rem 2rem;
+  color: #6b7280;
+}
+
+.lista-vacia p {
+  font-size: 1.125rem;
+  margin-bottom: 1.5rem;
+}
+
+.lista-vacia-botones {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn-ejemplo {
+  padding: 0.75rem 1.5rem;
+  background: #f3f4f6;
+  color: #111827;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-ejemplo:hover {
+  background: #e5e7eb;
+  border-color: #9ca3af;
+}
+
+.fichas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.ficha-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 1.5rem;
+  transition: box-shadow 0.2s, transform 0.2s;
+  cursor: pointer;
+}
+
+.ficha-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.ficha-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.ficha-card-titulo {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #111827;
+  margin: 0;
+  flex: 1;
+  margin-right: 0.5rem;
+}
+
+.ficha-card-acciones {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.btn-compartir-card,
+.btn-pdf-card,
+.btn-editar,
+.btn-eliminar-card {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+  color: #6b7280;
+}
+
+.btn-compartir-card:hover,
+.btn-pdf-card:hover,
+.btn-editar:hover,
+.btn-eliminar-card:hover {
+  color: #111827;
+}
+
+.btn-compartir-card:hover {
+  background: #dbeafe;
+}
+
+.btn-pdf-card:hover {
+  background: #fef3c7;
+}
+
+.btn-editar:hover {
+  background: #f3f4f6;
+}
+
+.btn-eliminar-card:hover {
+  background: #fee2e2;
+}
+
+.ficha-card-info {
+  margin-bottom: 1rem;
+}
+
+.ficha-card-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.875rem;
+}
+
+.ficha-card-label {
+  font-weight: 500;
+  color: #6b7280;
+}
+
+.ficha-card-item span:last-child {
+  color: #111827;
+}
+
+.ficha-card-progreso {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e5e7eb;
+}
+
+.progreso-bar {
+  width: 100%;
+  height: 8px;
+  background: #e5e7eb;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+
+.progreso-fill {
+  height: 100%;
+  background: #111827;
+  transition: width 0.3s;
+}
+
+.progreso-texto {
+  font-size: 0.75rem;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.btn-ver-ficha {
+  width: 100%;
+  margin-top: 1rem;
+  padding: 0.75rem;
+  background: transparent;
+  color: #111827;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-ver-ficha:hover {
+  background: #f9fafb;
+  border-color: #9ca3af;
+}
+
+@media (max-width: 640px) {
+  .lista-fichas {
+    padding: 1rem;
+  }
+
+  .lista-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .lista-header-botones {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .btn-ejemplo-header,
+  .btn-nueva-ficha {
+    width: 100%;
+  }
+
+  .lista-titulo {
+    font-size: 1.5rem;
+  }
+
+  .fichas-grid {
+    grid-template-columns: 1fr;
+  }
+}
